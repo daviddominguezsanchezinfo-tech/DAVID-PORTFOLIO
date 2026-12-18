@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>404 · Archivo no encontrado · David Domínguez</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/favicon.png">
+<style>
+:root{--acc:#d4ff2a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#fff;color:#000;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+header{background:rgba(0,0,0,.92);color:#fff;height:64px;display:flex;align-items:center;padding:0 clamp(20px,3vw,40px);box-shadow:0 1px 0 rgba(255,255,255,.12)}
+header a{color:#fff;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+header img{height:30px;width:auto}
+main{flex:1;display:grid;place-items:center;padding:clamp(40px,8vh,90px) 24px;text-align:center}
+.f{display:inline-flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:clamp(22px,4vh,40px);animation:in .7s cubic-bezier(.16,1,.3,1) both}
+.d{width:96px;height:116px;background:#ecece8;position:relative;clip-path:polygon(0 0,74% 0,100% 22%,100% 100%,0 100%);display:flex;align-items:flex-end;padding:12px;font-weight:700;font-size:15px;letter-spacing:-.02em;color:#8a8a86}
+.d::after{content:"";position:absolute;right:0;top:0;width:26%;height:22%;background:rgba(0,0,0,.14);clip-path:polygon(0 0,100% 100%,0 100%)}
+.n{font-size:13px;background:#2f6df6;color:#fff;padding:3px 8px;border-radius:5px;max-width:260px}
+h1{font-size:clamp(96px,20vw,260px);font-weight:700;letter-spacing:-.06em;line-height:.8;animation:in .8s .05s cubic-bezier(.16,1,.3,1) both}
+p{font-size:clamp(17px,1.6vw,21px);line-height:1.4;max-width:30ch;margin:clamp(20px,3vh,32px) auto 0;color:#222;animation:in .8s .1s cubic-bezier(.16,1,.3,1) both}
+.b{display:inline-flex;align-items:center;gap:10px;margin-top:clamp(26px,4vh,40px);background:#000;color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:13px 22px;border-radius:999px;transition:transform .25s,box-shadow .25s;animation:in .8s .15s cubic-bezier(.16,1,.3,1) both}
+.b span{color:var(--acc)}
+.b:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/img/yo-peque-sticker.png?v=3" alt="">David Domínguez</a></header>
+<main>
+  <div>
+    <div class="f" aria-hidden="true"><div class="d">?</div><span class="n">pagina_que_buscas_v.final.jpg</span></div>
+    <h1>404</h1>
+    <p>Este archivo no está en la carpeta. Puede que se haya movido o que nunca llegara a la&nbsp;v.final&nbsp;:)</p>
+    <a class="b" href="/">Volver al portfolio <span>→</span></a>
+  </div>
+</main>
+</body>
+</html>
