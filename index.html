@@ -560,7 +560,7 @@ const media=(o,lb)=>o.vm?(lb?`<div class="vml" style="background-image:url(${o.t
 const STK='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg>';
 const PLY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 const card=(x,i,k)=>{const n=x.it.length,[br,ty]=x.m.split(' · ');return `<button class="dfi new" data-i="${i}"${x.nc?' data-nc':''}${x.nc4?' data-nc4':''} style="animation-delay:${(k%10)*40}ms${x.op?`;--op:${x.op}`:''}" aria-label="${x.m}${n>1?', '+n+' piezas':''}"><span class="ic">${media(x.it[0])}</span>${n>1?`<span class="bdg">${STK}1/${n}</span>`:x.it[0].v?`<span class="bdg">${PLY}Vídeo</span>`:''}<span class="cp"><b>${br}</b><span>${ty}</span></span></button>`;};
-const ORD={4:[0, 1, 7, 12, 15, 5, 14, 3, 8, 2, 10, 9, 13, 4, 6, 11, 16],3:[0, 14, 1, 10, 8, 6, 7, 2, 12, 4, 3, 5, 11, 15, 9, 13, 16]};
+const ORD={4:[0, 3, 1, 14, 12, 9, 2, 8, 15, 7, 10, 6, 13, 5, 4, 11, 16],3:[0, 14, 1, 10, 8, 6, 7, 2, 12, 4, 3, 5, 11, 15, 9, 13, 16]};
 let dvCols=0;function dvRender(){const n=innerWidth<=600?1:innerWidth<=1100?3:4;if(n===dvCols)return;dvCols=n;const cols=Array.from({length:n},()=>[]),hh=Array(n).fill(0);(ORD[n]||C.map((_,i)=>i)).forEach(i=>{const x=C[i];let k=0;for(let c=1;c<n;c++)if(hh[c]<hh[k]-1e-6)k=c;cols[k].push(card(x,i,i));hh[k]+=(x.r||1.25)+.068;});MAS.innerHTML=cols.map(c=>'<div class="mc">'+c.join('')+'</div>').join('');requestAnimationFrame(dvBal);}
 /* equilibra las columnas: reparte la diferencia entre las imágenes de cada columna (recorte mínimo) para que todas acaben a la misma altura */
 function dvBal(){const cols=[...MAS.querySelectorAll('.mc')];const SEL='.ic>img,.ic>video,.ic>.vmc';
