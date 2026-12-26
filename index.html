@@ -507,7 +507,7 @@ const P=[
   img:['falcon-board.jpg'],cr:[['Dirección de arte','David Domínguez Sánchez'],['Copywriter','Alejandra Fernández-Villacañas Sánchez']],beh:'253469567/Todo-presidente-necesita-su-Falcon-Capitan-Amrica',y:'2025',r:2},
  {t:'Repiqueteo Desk',b:'Alhambra | c de c',tags:['Experiencial','Branded content'],aw:'Ganador · Día E 2025 · c de c',
   c:[['Reto',"Una acción culturalmente relevante para jóvenes, anclada al claim «Sin prisa» y ligada a los valores y la estética consagrada de Cervezas Alhambra."],['Idea',"Un Tiny Desk secreto donde La Plazuela usa la botella 1925 como instrumento: es la única del mercado sin etiqueta, con la información en relieve sobre el vidrio, y eso permite hacer percusión con ella."],['Ejecución',"Paramos a gente por Madrid con una pregunta: «¿Tienes 1925 segundos?». Quien acepta acaba en el Corral de la Morería, en un concierto que dura exactamente eso, como su cerveza. Sin móviles, sin prisa, y grabado como contenido para redes."]],
-  img:['repiqueteo-board.jpg?v=2'],sm:['252495515_01','252495515_02','252495515_03'],vm:['1208730670','Video concept',1280/720],cr:[['','David Domínguez Sánchez'],['','Alejandra Fernández-Villacañas Sánchez'],['','Lucía Espada'],['','Ester Caballero'],['','María Goyanes'],['','Ignacio Arena']],beh:'252495515/Repiqueteo-Desk-Cervezas-Alhambra',y:'2025',r:1},
+  img:['repiqueteo-board.jpg?v=2'],sm:['252495515_01','252495515_02','252495515_03'],vm:['1208730670','Video concept',1280/720],cr:[['','David Domínguez'],['','Alejandra Fernández-Villacañas'],['','Lucía Espada'],['','Ester Caballero'],['','María Goyanes'],['','Ignacio Arena']],beh:'252495515/Repiqueteo-Desk-Cervezas-Alhambra',y:'2025',r:1},
  {t:"Cuenca's Driving Habits School",b:'Fundación Línea Directa | Young Lions Spain 2026 PR',tags:['PR','Acción especial','RSC'],
   c:[['Reto',"Hablarle al público joven de seguridad vial sin dramatismos y sin usar el miedo."],['Contexto',"Cuenca es conocida porque los famosos se sacan allí el carnet en 14 días. Pero sabemos que un hábito se construye en 21."],['Idea',"Fundación Línea Directa colabora con Autoescuela San Cristóbal y paga la semana que falta a celebrities y jóvenes."]],
   img:['cuenca-board.jpg'],cr:[['Dirección de arte','David Domínguez Sánchez'],['Copywriter','Alejandra Fernández-Villacañas Sánchez']],beh:'252501089/Cuencas-Driving-Habits-School-Young-Lions-Spain-PR',y:'2026',r:2},
@@ -538,7 +538,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 const D='img/dia/';
 const C=[
  {r:1.778,m:'Domino’s × Metrika · Reel',it:['vimeo:1255857582:1280:2276:2238334478-fea109909e54bc025bbb8c9b147d41c928c75d40c046a78609b78e70fc79da5a']},
- {r:1.778,m:'Mahou · Navidad',it:['mahou-la-pregunta-hd.mp4']},
+ {r:1.778,m:'Mahou · Reel',it:['mahou-la-pregunta-hd.mp4']},
  {r:1.333,m:'Mayoral · Navidad',it:['mayoral-estrella.jpg']},
  {r:1.25,m:'Instax · Lanzamiento',it:['instax-ver.jpg','instax-llevar.jpg','instax-imprimir.jpg'],op:'50% 100%',nc4:1},
  {r:1.333,m:'Domino’s · Sorteo Comic-Con',it:['dominos-comiccon.jpg']},
@@ -560,7 +560,7 @@ const media=(o,lb)=>o.vm?(lb?`<div class="vml" style="background-image:url(${o.t
 const STK='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/></svg>';
 const PLY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
 const card=(x,i,k)=>{const n=x.it.length,[br,ty]=x.m.split(' · ');return `<button class="dfi new" data-i="${i}"${x.nc?' data-nc':''}${x.nc4?' data-nc4':''} style="animation-delay:${(k%10)*40}ms${x.op?`;--op:${x.op}`:''}" aria-label="${x.m}${n>1?', '+n+' piezas':''}"><span class="ic">${media(x.it[0])}</span>${n>1?`<span class="bdg">${STK}1/${n}</span>`:x.it[0].v?`<span class="bdg">${PLY}Vídeo</span>`:''}<span class="cp"><b>${br}</b><span>${ty}</span></span></button>`;};
-const ORD={4:[0, 3, 1, 14, 12, 9, 2, 8, 15, 7, 10, 6, 13, 5, 4, 11, 16],3:[0, 14, 1, 10, 8, 6, 7, 2, 12, 4, 3, 5, 11, 15, 9, 13, 16]};
+const ORD={4:[0, 9, 1, 7, 15, 14, 5, 3, 11, 6, 4, 10, 13, 2, 8, 12, 16],3:[0, 2, 1, 7, 12, 5, 10, 3, 6, 11, 15, 14, 9, 4, 13, 8, 16]};
 let dvCols=0;function dvRender(){const n=innerWidth<=600?1:innerWidth<=1100?3:4;if(n===dvCols)return;dvCols=n;const cols=Array.from({length:n},()=>[]),hh=Array(n).fill(0);(ORD[n]||C.map((_,i)=>i)).forEach(i=>{const x=C[i];let k=0;for(let c=1;c<n;c++)if(hh[c]<hh[k]-1e-6)k=c;cols[k].push(card(x,i,i));hh[k]+=(x.r||1.25)+.068;});MAS.innerHTML=cols.map(c=>'<div class="mc">'+c.join('')+'</div>').join('');requestAnimationFrame(dvBal);}
 /* equilibra las columnas: reparte la diferencia entre las imágenes de cada columna (recorte mínimo) para que todas acaben a la misma altura */
 function dvBal(){const cols=[...MAS.querySelectorAll('.mc')];const SEL='.ic>img,.ic>video,.ic>.vmc';
